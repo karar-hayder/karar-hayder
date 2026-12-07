@@ -1,6 +1,6 @@
 <!-- Profile Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=81A1F1&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I'm+Karar+Haider;Software+Developer;Systems+%7C+APIs+%7C+Real+Products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=81A1F1&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I'm+Karar+Haider;Software+Developer;I+build+systems+you+can+count+on" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -17,9 +17,9 @@
 ## About Me
 
 <p align="center">
-  Backend-focused software engineer with production experience building performance-conscious, transactional, and reliable systems, including fintech and payment infrastructure.<br>
-  I care deeply about correctness, architecture, and how software behaves under real-world constraints like scale and concurrency.<br>
-  I lead a three-person dev team on ongoing work, and have led different teams across multiple hackathons. I also share technical content on LinkedIn and YouTube.
+  Software developer from Baghdad. I build systems you can count on: payments that don't charge twice, ledgers that stay balanced, votes counted live without internet.<br>
+  Most of my work is backend (C#/ASP.NET Core, Python/Django, PostgreSQL), going full-stack (Next.js, React) when the product needs it.<br>
+  Right now I'm building Dowa Khana, pharmacy management software, and Shobi, order tracking for social sellers. I also teach backend development and share what I learn on LinkedIn and YouTube (Karar Dev).
 </p>
 
 ---
@@ -56,7 +56,7 @@ AI-enhanced social platform with real-time interaction and intelligent responses
 
 ### 🔍 [RepliCheck](https://github.com/karar-hayder/Replicheck)
 
-Static analysis tool scanning 750,000+ lines of code in under 6 seconds to surface duplication and complexity issues.
+Static analysis tool that surfaces duplication and complexity issues. Scanned about 630,000 lines of real-world code in 57.5 seconds (methodology in the repo).
 `Python` `CLI` `Static Analysis`
 
 <hr align="center" style="width:50%;" color="#81A1C1" >
@@ -126,8 +126,8 @@ Integrity-focused backup engine with atomic operations, manifest-based verificat
 ## Current Focus Areas
 
 Building systems that can't afford to be wrong (money, votes, concurrency).
-Performance at scale, staying fast under real load.
-Shipping full products people actually use, not prototypes.
+Learning how systems behave under real load: scaling, CI/CD and production operations.
+Taking my own products from first commit to real users.
 
 ---
 
