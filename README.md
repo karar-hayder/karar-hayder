@@ -4,6 +4,9 @@
 </p>
 
 <p align="center">
+  <a href="https://kararhaider.com/?utm_source=github">
+    <img src="https://img.shields.io/badge/Website-kararhaider.com-1B2230?style=for-the-badge" alt="Website: kararhaider.com" />
+  </a>
   <a href="https://linkedin.com/in/karar-haider">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
